@@ -1,0 +1,158 @@
+/* Card.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #f5f5f5;
+}
+
+/* Common Card Styles */
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(184, 241, 237, 0.1);
+  overflow: hidden;
+  width: 100%;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  background: #92c3f4;
+  color: black;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Card Content with proper spacing */
+.card-content {
+  flex: 1;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card Row Styling - Label Left, Value Right */
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.card-row:last-child {
+  border-bottom: none;
+}
+
+.card-label {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.card-value {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2c3e50;
+  min-width: 80px;
+  text-align: right;
+}
+
+/* Specific Card Heights and Row Distribution */
+
+/* Checkouts card - 2 rows */
+.checkouts-card {
+  height: 300px;
+}
+
+
+/* Incidents card - 5 rows */
+.incidents-card {
+  height: 300px;
+}
+
+.incidents-card .card-content {
+  justify-content: space-between;
+  height: calc(100% - 50px); /* Minus title height */
+}
+
+.incidents-card .card-row {
+  height: 20%; /* 5 equal rows */
+  align-items: center;
+  padding: 12px 20px;
+}
+
+/* Work Order card - 4 rows */
+.workorder-card {
+  height: 300px;
+}
+
+.workorder-card .card-content {
+  justify-content: space-between;
+  height: calc(100% - 50px); /* Minus title height */
+}
+
+.workorder-card .card-row {
+  height: 25%; /* 4 equal rows */
+  align-items: center;
+  padding: 14px 20px;
+}
+
+/* Alternative: Using Flex Grow for Equal Distribution */
+.card-content-alt {
+  flex: 1;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-row-alt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  flex: 1;
+  border-bottom: 1px solid #eee;
+}
+
+.card-row-alt:last-child {
+  border-bottom: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .dashboard-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .card {
+    min-height: 250px;
+  }
+  
+  .checkouts-card .card-row,
+  .incidents-card .card-row,
+  .workorder-card .card-row {
+    padding: 12px 15px;
+  }
+}

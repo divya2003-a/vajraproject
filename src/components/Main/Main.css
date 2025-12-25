@@ -1,0 +1,103 @@
+.bottom-section {
+  background-color: #ffffff;
+  padding: 20px 0;
+  margin-top: -20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.bottom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.monthly-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.vajra-text {
+  color: #ec4899; /* Exact pink from Vajra logo in screenshot */
+  font-style: italic;
+  font-weight: 800;
+}
+
+.month-section {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Perfect spacing as in image */
+}
+
+.date-chip {
+  background: #ffffff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+  color: #334155;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  white-space: nowrap;
+}
+
+.date-chip i {
+  color: #3b82f6;
+  font-size: 16px;
+}
+
+.arrow-box {
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s;
+}
+
+.arrow-box:hover {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.arrow-box i {
+  font-size: 16px;
+  color: #475569;
+}
+
+.download-btn {
+  background: #3b82f6;
+  color: #ffffff;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+  transition: all 0.2s;
+}
+
+.download-btn:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 8px rgba(59, 130, 246, 0.3);
+}
+
+.download-btn i {
+  font-size: 16px;
+}

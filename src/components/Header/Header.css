@@ -1,0 +1,326 @@
+/* .main-header {
+  width: 100%;
+  background: #d9e0e7;
+  padding: 20px 30px;
+} */
+.main-header {
+  width: 100%;
+  background: #f0f4f8;   /* FINAL PERFECT MATCH COLOR */
+  padding: 20px 30px;
+}
+
+/* Make sure bottom section does not override color */
+.bottom-header {
+  background: transparent; 
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.left-part {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.back-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #3b82f6;
+  font-size: 18px;
+  cursor: pointer;
+  border: 1px solid #e2e8f0;
+  transition: all 0.2s;
+}
+
+.back-icon:hover {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.subtitle {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+.right-part {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.chip {
+  background: #ffffff;
+  padding: 10px 16px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.chip-circle {
+  background: #1e293b;
+  color: #ffffff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.dropdown-chip i {
+  margin-left: 8px;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.round-icon {
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.round-icon i {
+  font-size: 18px;
+  color: #475569;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: #1e293b;
+  border-radius: 50%;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Bottom Section */
+/* .bottom-section {
+  background: #ffffff;
+  padding: 16px 0;
+  border-top: 1px solid #e6e7eb;
+} */
+
+.bottom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.monthly-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.vajra-text {
+  color: #ec4899; /* Pinkish color matching the Vajra logo in image */
+  font-style: italic;
+}
+
+.month-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.date-chip {
+  background: #ffffff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+  color: #334155;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.date-chip i {
+  color: #3b82f6;
+}
+
+.arrow-box {
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.arrow-box i {
+  font-size: 16px;
+  color: #475569;
+}
+
+.download-btn {
+  background: #3b82f6;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.2);
+  transition: all 0.2s;
+}
+
+.download-btn:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+.bottom-section{
+ background-color: white;
+ padding: 10px;
+}
+/* YOUR ORIGINAL CSS ABOVE — unchanged */
+
+
+/* --------------------------- */
+/* 📱 MOBILE RESPONSIVE VIEW  */
+/* --------------------------- */
+@media (max-width: 768px) {
+
+  .main-header {
+    padding: 15px 15px;
+  }
+
+  /* Top Header — Stack vertically */
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  /* Right part — wrap items */
+  .right-part {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .chip,
+  .dropdown-chip {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .round-icon,
+  .avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  /* Bottom section becomes column */
+  .bottom-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 10px;
+  }
+
+  .month-section {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .monthly-title {
+    font-size: 20px;
+  }
+
+  .date-chip {
+    padding: 8px 16px;
+  }
+
+  .download-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* --------------------------- */
+/* 📱 VERY SMALL DEVICES       */
+/* --------------------------- */
+@media (max-width: 480px) {
+
+  .title {
+    font-size: 20px;
+  }
+
+  .chip,
+  .dropdown-chip {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .date-chip {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .arrow-box {
+    width: 34px;
+    height: 34px;
+  }
+
+  .download-btn {
+    padding: 8px 20px;
+  }
+}
+

@@ -1,0 +1,193 @@
+.hospital-dashboard-container {
+  min-height: 100vh;
+  background-color: #f5f7fd;
+  padding: 24px;
+}
+
+.hospital-dashboard-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hospital-dashboard-content > * + * {
+  margin-top: 32px;
+}
+
+/* Incident Header Card */
+.incident-header-card {
+  background: linear-gradient(to right, #22d3ee, #3b82f6);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+}
+
+.incident-header-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.incident-header-stats {
+  text-align: right;
+}
+
+.incident-stat {
+  font-size: 18px;
+  margin: 0;
+  margin-bottom: 4px;
+}
+
+.incident-stat:last-child {
+  margin-bottom: 0;
+}
+
+/* Department Section */
+.department-section {
+  margin-bottom: 32px;
+}
+
+.department-section > * + * {
+  margin-top: 16px;
+}
+
+/* Department Header */
+.department-header {
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 16px;
+}
+
+.gradient-cyan-blue {
+  background: linear-gradient(to right, #22d3ee, #3b82f6);
+}
+
+.gradient-blue-dark {
+  background: linear-gradient(to right, #2563eb, #1e40af);
+}
+
+.department-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Assets Grid */
+.assets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .assets-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .assets-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Asset Card */
+.asset-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  transition: box-shadow 0.3s ease;
+}
+
+.asset-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.asset-name {
+  font-weight: 500;
+  color: #1f2937;
+  margin: 0;
+  font-size: 16px;
+}
+
+.asset-arrow {
+  color: #9ca3af;
+  font-size: 18px;
+}
+
+.asset-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.asset-detail-item {
+  font-size: 14px;
+  color: #4b5563;
+  margin: 0;
+}
+
+.asset-detail-label {
+  font-weight: 500;
+}
+
+/* Work Order Header Card */
+.work-order-header-card {
+  background: linear-gradient(to right, #2563eb, #1e40af);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.work-order-header-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.work-order-header-stats {
+  text-align: right;
+}
+
+.work-order-stat {
+  font-size: 18px;
+  margin: 0;
+  margin-bottom: 4px;
+}
+
+.work-order-stat:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hospital-dashboard-container {
+    padding: 16px;
+  }
+
+  .incident-header-card,
+  .work-order-card {
+    flex-direction: column !important;
+    gap: 16px;
+  }
+
+  .incident-header-stats,
+  .work-order-stats {
+    text-align: left;
+  }
+
+  .incident-header-title,
+  .work-order-title {
+    font-size: 18px;
+  }
+
+  .assets-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

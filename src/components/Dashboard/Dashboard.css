@@ -1,0 +1,339 @@
+/* PAGE BACKGROUND */
+.dashboard-page {
+  background: #F5F7FD;
+  min-height: 100vh;
+}
+
+/* BUTTONS */
+.month-btn {
+  background: #fff;
+  border: 1px solid #d0d0d0;
+  font-weight: 500;
+}
+
+.pdf-btn {
+  background: #244C98;
+  color: #fff;
+  border-radius: 8px;
+}
+
+/* HEADER CARD */
+.header-card {
+  background: #0d2757;
+  color: white;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+/* WHITE CARD */
+.white-card {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+/* BIG CARDS */
+.big-card {
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+}
+
+.pink-card {
+  background: linear-gradient(45deg, #EC6A6A, #D948B3);
+}
+
+.orange-card {
+  background: linear-gradient(45deg, #FF8A4C, #EF4444);
+}
+
+.purple-card {
+  background: linear-gradient(45deg, #A855F7, #EC4899);
+}
+
+/* BOTTOM ITEMS */
+.item {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+/* MAIN SECTION FIXED HEIGHT */
+.top-section {
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+/* EACH COLUMN MUST MATCH HEIGHT */
+.section-col {
+  height: 100%;
+  display: flex;
+}
+
+/* CARDS INSIDE TAKE FULL HEIGHT */
+.inner-card {
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  width: 100%;
+  height: 100%;
+}
+
+/* PIE CHART CARD SPECIAL LAYOUT */
+.pie-chart-card {
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CHART BOX MUST SCALE PERFECTLY */
+.chart-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PIE CHART SPECIFIC CONTAINER */
+.pie-chart-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* PIE AND LEGEND LAYOUT */
+.pie-with-legend {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  width: 100%;
+}
+
+/* PIE CHART AREA */
+.pie-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LEGEND AREA */
+.legend-area {
+  flex: 0 0 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 20px;
+}
+
+/* LEGEND ITEMS */
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.legend-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Dot styles */
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.working {
+  background: #244C98;
+}
+
+.not-working {
+  background: #EC6A6A;
+}
+
+.discarded {
+  background: #9CA3AF;
+}
+
+/* BAR CHART CONTAINER */
+.bar-chart-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ICON WRAPPER */
+.icon-wrapper {
+  width: 30px;
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-wrapper svg {
+  width: 100%;
+  height: auto;
+}
+
+.icon-wrapper i {
+  font-size: 28px;
+}
+
+/* MOBILE FIXES */
+@media (max-width: 767px) {
+  .header-card h5 {
+    font-size: 16px;
+  }
+
+  .white-card,
+  .big-card {
+    padding: 18px;
+  }
+
+  .top-section {
+    height: auto;
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .section-col {
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  .pie-chart-card,
+  .inner-card {
+    height: auto;
+  }
+
+  .pie-with-legend {
+    flex-direction: column;
+  }
+
+  .pie-area {
+    height: 200px;
+    width: 100%;
+  }
+
+  .legend-area {
+    flex: none;
+    width: 100%;
+    padding-left: 0;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+  }
+
+  .legend-item {
+    margin-bottom: 10px;
+  }
+}
+
+/* DESKTOP VIEW */
+@media (min-width: 992px) {
+  .top-section .col-lg-4 {
+    height: 100%;
+  }
+
+  .white-card,
+  .header-card {
+    height: 100%;
+  }
+
+  .pie-chart-card {
+    height: 100%;
+  }
+}
+
+/* TABLET VIEW */
+@media (min-width: 768px) and (max-width: 991px) {
+  .pie-area {
+    flex: 1;
+  }
+  
+  .legend-area {
+    flex: 0 0 40%;
+  }
+}
+/* PIE WRAPPER: TWO EQUAL WIDTH DIVS */
+.pie-wrapper {
+  display: flex;
+}
+
+/* LEGEND SIDE */
+/* Square styling (instead of dots) */
+.square {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+/* Square variants */
+.square.working { 
+  background-color: #102a5b; 
+  border-radius: 2px; /* Slightly rounded corners */
+}
+
+.square.not-working { 
+  background-color: #631520; 
+  border-radius: 2px;
+}
+
+.square.discarded { 
+  background-color: #8CA9FF; 
+  border-radius: 2px;
+}
+
+/* For sharper square corners (remove if you want perfect squares) */
+.square.sharp {
+  border-radius: 0;
+}
+
+/* Alternative: Perfect squares with no rounding */
+.square-perfect {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  margin-right: 8px;
+  flex-shrink: 0;
+  border-radius: 0;
+}
+
+.square-perfect.working { background-color: #244C98; }
+.square-perfect.not-working { background-color: #EC6A6A; }
+.square-perfect.discarded { background-color: #9CA3AF; }
+
+
+
+/* MOBILE VIEW */
+@media (max-width: 767px) {
+  .pie-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .legend-side {
+    padding-left: 0;
+    margin-top: 15px;
+  }
+
+  .legend-item {
+    justify-content: center;
+  }
+}
+.fs-6{
+  color: black;
+}
